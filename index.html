@@ -1710,7 +1710,7 @@
         id: 'nauticalChart',
         icon: '🗺️',
         name: 'Isla Verne Star Chart',
-        desc: "Shows the heading to Isla Verne (Bearing 230°) and notes the average distance from Earth to the Moon (six digits)."
+        desc: "Shows the heading to Isla Verne (Bearing 230°) and notes the average distance from Earth to the Moon (238, 855 miles)."
       },
       monkeyIdol: {
         id: 'monkeyIdol',
@@ -1765,7 +1765,7 @@
       },
       c7_star_sextant: {
         title: "Night Sky Sextant Alignment",
-        text: "Align the sextant to Polaris (North Star), Crescent Moon Phase, and Southern Cross."
+        text: "Align the sextant to Polaris (North Star), Full Moon Phase, and Southern Cross."
       },
       c8_ship_heading: {
         title: "Aston Mariner Helm Heading",
@@ -2326,14 +2326,14 @@
         ],
         hotspots: [
           {
-            id: "hs_moon_sky", x: 77, y: 19, label: "🌙 Crescent Moon",
+            id: "hs_moon_sky", x: 77, y: 19, label: "🌙 Full Moon",
             action: () => "Silvery moonlight dances across the waves. Paco notes: 'That distance is written on your star chart and on the observatory plaque — six digits!'"
           },
           {
             id: "hs_constellation", x: 35, y: 18, label: "✨ Guiding Stars",
             action: () => {
               unlockClue('c7_star_sextant');
-              return "Your star chart highlights three celestial markers: Polaris (North Star), Crescent Moon, and Southern Cross.";
+              return "Your star chart highlights three celestial markers: Polaris (North Star), Full Moon, and Southern Cross.";
             }
           },
           {
@@ -3410,13 +3410,13 @@
             },
             {
               label: "Cubs Second Baseman #23",
-              choices: ["Ryne Sandberg", "Frank Thomas (White Sox!)", "Carlton Fisk (White Sox!)"],
+              choices: ["Ryne Sandberg", "Frank Thomas", "Carlton Fisk"],
               answer: "Ryne Sandberg"
             },
             {
               label: "Modern Cubs World Series Year",
-              choices: ["2005 (White Sox - No!)", "2016 (Cubs Win!)", "1917 (White Sox - No!)"],
-              answer: "2016 (Cubs Win!)"
+              choices: ["2005", "2016", "1917"],
+              answer: "2016"
             }
           ],
           onSolved: () => {
